@@ -1,2 +1,1 @@
-# hello-world
-Git Hub workflow practice
+#Esto es una introducción a lo que quiero intentar hacer para mi vida. 
